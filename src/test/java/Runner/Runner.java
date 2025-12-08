@@ -16,7 +16,7 @@ import io.cucumber.junit.CucumberOptions;
 				
 					glue="StepDef",
 		
-				  plugin = {"pretty", "html:target/Cucumber-report.html","json:target/cucumber.json"}
+				  plugin = {"pretty", "html:target/Cucumber-report.html","json:target/Cucumber-report.json"}
 		)
 
 public class Runner {
