@@ -69,7 +69,7 @@
                 <configuration>
                     <includes>
                         <!-- All test runner files ending with Test.java -->
-                        <include>**/*Test.java</include>
+                        <include>**/*Runner.java</include>
                     </includes>
                 </configuration>
             </plugin>
